@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Mobile Legends: Bang Bang Wiki - Comprehensive database of heroes, items, and emblems with detailed stats and information.">
+    <meta name="keywords" content="Mobile Legends, MLBB, heroes, items, emblems, wiki, database, stats">
+    <meta name="author" content="MLBB Wiki">
+
+    <title>MLBB Wiki - Mobile Legends: Bang Bang Database</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>MLBB<span class="logo-accent">.wiki</span></h1>
+            </div>
+            <nav class="nav">
+                <a href="#home" class="nav-link active" data-page="home">
+                    <span class="nav-icon">🏠</span>
+                    <span>Home</span>
+                </a>
+                <a href="#heroes" class="nav-link" data-page="heroes">
+                    <span class="nav-icon">⚔️</span>
+                    <span>Heroes</span>
+                </a>
+                <a href="#items" class="nav-link" data-page="items">
+                    <span class="nav-icon">🛡️</span>
+                    <span>Items</span>
+                </a>
+                <a href="#emblems" class="nav-link" data-page="emblems">
+                    <span class="nav-icon">💎</span>
+                    <span>Emblems</span>
+                </a>
+                <a href="#guide" class="nav-link" data-page="guide">
+                    <span class="nav-icon">📖</span>
+                    <span>Guide</span>
+                </a>
+            </nav>
+            <div class="search-container">
+                <input type="text" id="global-search" class="search-input" placeholder="Search...">
+                <span class="search-icon">🔍</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-content" id="app">
+        <!-- Content will be dynamically loaded here -->
+        <div class="loading">
+            <div class="loading-spinner"></div>
+            <p>Loading MLBB data...</p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 MLBB Wiki | Data sourced from <a href="https://github.com/p3hndrx/MLBB-API" target="_blank"
+                    rel="noopener">MLBB-API</a></p>
+            <p class="disclaimer">Mobile Legends: Bang Bang is a trademark of Moonton. This site is not affiliated with
+                or endorsed by Moonton.</p>
+        </div>
+    </footer>
+
+    <!-- Application Script -->
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <span>↑</span>
+    </button>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
